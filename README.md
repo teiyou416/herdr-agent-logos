@@ -2,7 +2,7 @@
 
 Vendor logos in front of agent names in the [herdr](https://herdr.dev) sidebar, so you can tell Claude from Codex at a glance.
 
-![Codex, Claude, Antigravity and Pi in the herdr sidebar, each with its logo](assets/sidebar.png)
+![Claude, Codex, Antigravity and Pi in the herdr sidebar, each with its logo](assets/sidebar.png)
 
 It is one bash script. It runs no background process and does not edit your `config.toml`.
 
