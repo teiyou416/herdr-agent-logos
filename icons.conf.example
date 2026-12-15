@@ -1,0 +1,16 @@
+# Copy to "$(herdr plugin config-dir herdr-agent-logos)/icons.conf" and edit.
+# Lines are key=value. Run the refresh action after changing this file:
+#   herdr plugin action invoke herdr-agent-logos.refresh
+
+# auto  = use a Nerd Font logo when an installed Nerd Font has it, else emoji (default)
+# nerd  = always use Nerd Font logos
+# emoji = always use emoji
+mode=auto
+
+# Override the icon for one agent with any text. The key is herdr's agent id
+# (claude, codex, gemini, agy, cursor, copilot, opencode, pi, grok, ...).
+#icon.claude=C
+#icon.opencode=[]
+
+# Icon for agents that have no entry of their own.
+#icon.other=*

@@ -1,0 +1,29 @@
+id = "herdr-agent-logos"
+name = "Agent Logos"
+version = "0.1.0"
+min_herdr_version = "0.9.0"
+description = "Vendor logos in front of agent names in the sidebar: Claude, OpenAI, Cursor, Copilot, Google, with emoji fallback"
+platforms = ["macos", "linux"]
+
+# Re-detect fonts and tag every agent that is already running.
+[[startup]]
+command = ["bash", "agent-logos.sh", "startup"]
+
+# Tag each agent as soon as herdr detects it.
+[[events]]
+on = "pane.agent_detected"
+command = ["bash", "agent-logos.sh", "pane"]
+
+[[actions]]
+id = "refresh"
+title = "Agent Logos: refresh"
+description = "Re-detect installed fonts and re-apply logos to every agent"
+contexts = ["global"]
+command = ["bash", "agent-logos.sh", "refresh"]
+
+[[actions]]
+id = "clear"
+title = "Agent Logos: clear all logos"
+description = "Remove the logos this plugin added (names set by other plugins are left alone)"
+contexts = ["global"]
+command = ["bash", "agent-logos.sh", "clear"]
