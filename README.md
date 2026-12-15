@@ -2,11 +2,15 @@
 
 Vendor logos in front of agent names in the [herdr](https://herdr.dev) sidebar, so you can tell Claude from Codex at a glance.
 
+![Codex, Claude, Antigravity and Pi in the herdr sidebar, each with its logo](assets/sidebar.png)
+
 It is one bash script. It runs no background process and does not edit your `config.toml`.
 
 ## What you get
 
-| Agent (herdr id) | Icon with a Nerd Font | Emoji fallback |
+The logos are Nerd Font glyphs, as in the screenshot above. GitHub cannot display those glyphs, so the table names them. The last column is what you see instead when no installed Nerd Font has the glyph.
+
+| Agent (herdr id) | Logo | Without a Nerd Font |
 |---|---|---|
 | `claude` | Claude logo (`cod-claude`, U+EC82) | 🟠 |
 | `codex` | OpenAI logo (`cod-openai`, U+EC81) | 🟢 |
